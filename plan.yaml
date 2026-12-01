@@ -1,4 +1,4 @@
-schema: noizu.run-plan/v1
+schema: nrp.run-plan/v1
 name: nrp-spike
 title: Feasibility Spike — minimal prototype to an evidence-backed GO/NO-GO
 description: >-

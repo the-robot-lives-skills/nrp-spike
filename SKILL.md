@@ -8,7 +8,7 @@ description: Executable run plan that turns a "could we...?" feasibility questio
 Takes a feasibility question from "could we...?" to a defensible GO/NO-GO in one run —
 the rapid-prototype skill's four-phase discipline (Frame / Spike / Evaluate /
 Recommend), promoted into an executable plan. The manifest (`plan.yaml`,
-`noizu.run-plan/v1`) is normative — this file orients; the runner executes from the
+`nrp.run-plan/v1`) is normative — this file orients; the runner executes from the
 manifest.
 
 ## The spike shape (30 seconds)
